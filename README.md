@@ -1,6 +1,6 @@
 # maaadhavq.github.io
 
-Personal portfolio of Madhav K, AI engineer in Chennai: **https://maaadhavq.github.io**
+Personal portfolio of Madhav K, computer science graduate in Chennai: **https://maaadhavq.github.io**
 
 Plain HTML, CSS and vanilla JavaScript. No framework and no build step.
 

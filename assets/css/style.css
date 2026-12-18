@@ -325,7 +325,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
 
 /* ---------- v5: type ---------- */
 h1, h2, .tile-name, .peek-body h3, .b-head, .pub-title, .case-head h1, .contact-card h2, .brand { font-family: var(--f-head); font-optical-sizing: auto; }
-.intro h1 { font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; font-size: clamp(2.4rem, 1.4rem + 4.2vw, 4.4rem); max-width: 16ch; }
+.intro h1 { font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; font-size: clamp(2.4rem, 1.4rem + 4.2vw, 4.4rem); max-width: 24ch; }
 .sec-head h2 { font-weight: 700; letter-spacing: -0.03em; }
 
 /* headline: words rise in, then the last word cycles */
