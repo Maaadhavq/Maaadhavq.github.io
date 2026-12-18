@@ -200,6 +200,40 @@
     pick('1');
   });
 
+  // ---- Live demo: OpenPath paths (looked up in the app's own results for all 100 answer combinations) ----
+  document.querySelectorAll('.demo-paths').forEach(function (box) {
+    var d = JSON.parse(box.querySelector('.op-data').textContent), ta = false;
+    var groups = Array.prototype.slice.call(box.querySelectorAll('.op-q')), list = box.querySelector('.op-paths'), lang = box.querySelector('.op-lang');
+    var picked = groups.map(function (g) { return +g.querySelector('.op-b.on').getAttribute('data-o'); });
+    function draw() {
+      var row = (picked[0] * d.n[1] + picked[1]) * d.n[2] + picked[2];
+      list.textContent = '';
+      for (var k = 0; k < 4; k++) {
+        var p = d.paths[parseInt(d.rows.charAt(row * 4 + k), 16)], li = document.createElement('li'), b = document.createElement('b'), t = document.createElement('span');
+        b.textContent = p[ta ? 2 : 0]; t.textContent = p[ta ? 3 : 1];
+        if (k === 3) li.className = 'wild';
+        li.appendChild(b); li.appendChild(t); list.appendChild(li);
+      }
+      list.classList.remove('swap-in'); void list.offsetWidth; list.classList.add('swap-in');
+    }
+    groups.forEach(function (g, gi) {
+      g.addEventListener('click', function (e) {
+        var b = e.target.closest('.op-b'); if (!b) return;
+        picked[gi] = +b.getAttribute('data-o');
+        g.querySelectorAll('.op-b').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+        draw();
+      });
+    });
+    lang.addEventListener('click', function () {
+      ta = !ta;
+      box.querySelectorAll('[data-ta]').forEach(function (x) { x.textContent = x.getAttribute(ta ? 'data-ta' : 'data-en'); x.lang = ta ? 'ta' : 'en'; });
+      list.lang = ta ? 'ta' : 'en';
+      lang.textContent = ta ? 'In English' : '\u0ba4\u0bae\u0bbf\u0bb4\u0bbf\u0bb2\u0bcd'; lang.lang = ta ? 'en' : 'ta';
+      lang.setAttribute('aria-pressed', ta ? 'true' : 'false');
+      draw();
+    });
+  });
+
   // ---- Skills point to work ----
   var skillRead = document.querySelector('.skill-read'), bento = document.querySelector('.bento');
   var fbar = document.querySelector('.filter-bar'), activeSkill = null;

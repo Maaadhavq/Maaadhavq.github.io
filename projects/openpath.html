@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenPath · Madhav K</title>
+  <meta name="description" content="OpenPath, a Tamil voice-first career and scholarship guide for rural students that works offline. Finalist in the Citi India Ada Lovelace Hackathon 2026.">
+  <link rel="canonical" href="https://maaadhavq.github.io/projects/openpath.html">
+  <meta name="theme-color" content="#eff1ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1511" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Madhav K">
+  <meta property="og:title" content="OpenPath: case study">
+  <meta property="og:description" content="OpenPath, a Tamil voice-first career and scholarship guide for rural students that works offline. Finalist in the Citi India Ada Lovelace Hackathon 2026.">
+  <meta property="og:url" content="https://maaadhavq.github.io/projects/openpath.html">
+  <meta property="og:image" content="https://maaadhavq.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Madhav K, AI developer who ships products">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Martian+Mono:wdth,wght@87.5,400;87.5,500&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css?v=017a76d9">
+  <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})},2500)})()</script>
+  <script src="/assets/js/theme.js?v=f7ffb57b" defer></script>
+  <script src="/assets/js/site.js?v=5af486ed" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor-tag" aria-hidden="true">Quick look</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Madhav K</a>
+    <nav class="pill" aria-label="Sections">
+      <span class="pill-ind" aria-hidden="true"></span>
+      <a href="/#work">Work</a>
+      <a href="/#beliefs">Habits</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <div class="head-right">
+      <span class="clock" data-clock hidden>Chennai <time></time></span>
+      <button class="theme-toggle" type="button" aria-label="Toggle colour theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="case-head">
+      <a class="back" href="/#work">← All work</a>
+      <h1>OpenPath</h1>
+      <p class="lede">OpenPath is a Tamil and English phone app for students in Classes 9 to 12 in rural Tamil Nadu. It asks three questions, suggests career paths, makes a 4-week plan and checks 11 scholarships, all without a signal. Their class teacher gets a page showing who is stuck and on what.</p>
+      <dl class="facts"><div><dt>Area</dt><dd>Education · Tamil voice</dd></div><div><dt>Role</dt><dd>Team lead (5 people): architecture, FastAPI server, voice pipeline, deployment</dd></div><div><dt>Event</dt><dd>Finalist, Citi India Ada Lovelace Hackathon 2026 (1,100 teams)</dd></div><div><dt>Stack</dt><dd>Python, FastAPI, Sarvam (Saaras v4, Sarvam-105B), JavaScript PWA, Flutter, PyTest, Playwright</dd></div><div><dt>Links</dt><dd><a href="https://openpath.rrex.cc/">Live app</a> · <a href="https://github.com/Maaadhavq/openpath">GitHub</a></dd></div></dl>
+    </div>
+    <figure class="shot case-shot"><img style="view-transition-name: shot-openpath" src="/assets/img/openpath-1280.webp" srcset="/assets/img/openpath-640.webp 640w, /assets/img/openpath-1280.webp 1280w" sizes="(min-width: 62rem) 60rem, 100vw" width="1280" height="1096" loading="lazy" decoding="async" alt="Three OpenPath phone screens side by side: a question in Tamil with a Speak button and five picture answers, the career paths it suggests in Tamil, and the scholarships a sample student can get with the documents missing"><figcaption>The student app running locally with its sample student, Kavya. Two screens in Tamil, one in English.</figcaption></figure>
+    <article class="case">
+      <section aria-labelledby="openpath-0">
+        <h2 id="openpath-0">Problem</h2>
+        <div class="prose">
+          <p>Rural students in Tamil Nadu mostly hear about two careers: teacher and nurse. Scholarships exist, but nobody tells them, the forms are in English, and a missing bank account or income certificate quietly blocks the application.</p>
+          <p>Class 10 is where this matters most. A student picks a Class 11 group, an ITI or a diploma a few weeks after the results, often without having seen the other options.</p>
+        </div>
+      </section>
+      <section aria-labelledby="openpath-1">
+        <h2 id="openpath-1">Users</h2>
+        <div class="prose">
+          <p>We designed for two people. Kavya is 15, in Class 10 at a government school in Ramanathapuram, and keeps her family shop's accounts. The family shares one phone and the signal is patchy. Ms Selvi is her class teacher, with 40 students, little time and no training in career guidance. Both are personas; the class shown in the demo is sample data.</p>
+        </div>
+      </section>
+      <section aria-labelledby="openpath-2">
+        <h2 id="openpath-2">Constraints</h2>
+        <div class="prose">
+          <ul>
+            <li><strong>Patchy signal.</strong> Paths, the plan and the scholarship check have to work in airplane mode.</li>
+            <li><strong>Sensitive answers.</strong> Scholarship rules ask about caste, income and gender, and the phone is shared.</li>
+            <li><strong>Reading level and language.</strong> Students should be able to speak in Tamil or tap a picture.</li>
+            <li><strong>Time.</strong> The finale build was made over the last weekend of November 2026.</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="openpath-3">
+        <h2 id="openpath-3">What I built</h2>
+        <div class="prose">
+          <p>I wrote the server, the voice pipeline, offline sync, and the first web app and teacher page, and I ran the deployment until the day before the finale. A teammate, <a href="https://github.com/rrex971">rrex971</a>, then built the Flutter app, reworked the web UI you see here, added family accounts on the server and story narration, and moved hosting to the team's own machine.</p>
+          <ol>
+            <li><strong>Voice answers.</strong> The phone records up to 20 seconds. Saaras v4 writes out the Tamil, and Sarvam-105B picks the picture it matches and replies in checked JSON. If the model fails or replies badly, keyword matching suggests an answer. Nothing is saved until the student taps to confirm.</li>
+            <li><strong>Career paths.</strong> Each answer adds skill points, and 14 paths are scored against them. At most one of the three suggestions can be a usual career (teacher, nurse, engineer), at least one has to be possible without a degree, and a fourth wildcard comes from a skill the others don't use.</li>
+            <li><strong>Scholarship check.</strong> 11 schemes written as 26 rule checks, each with its source and the date it was checked. The answer can be eligible now, likely, later, or a list of the documents still missing.</li>
+            <li><strong>Offline sync.</strong> Progress waits on the phone and goes to the teacher when the signal returns. Repeats are stored once, and late updates are put in the right order.</li>
+            <li><strong>Teacher page.</strong> Who chose a path, who needs which document, and one card per blocker with what to do and a message for the parent in Tamil and English.</li>
+          </ol>
+          <figure class="case-fig"><span class="frame"><img src="/assets/img/openpath-teacher-1280.webp" srcset="/assets/img/openpath-teacher-640.webp 640w, /assets/img/openpath-teacher-1280.webp 1280w" sizes="(min-width: 50rem) 44rem, 100vw" width="1280" height="1370" loading="lazy" decoding="async" alt="OpenPath's teacher page for a sample class: 22 of 25 students chose a path, 9 need help with a document, with names grouped by the document they are missing"></span><figcaption>The teacher page with the sample class. Students are grouped by the document they are missing.</figcaption></figure>
+        </div>
+      </section>
+      <section aria-labelledby="openpath-4">
+        <h2 id="openpath-4">Metrics</h2>
+        <div class="prose">
+          <p>These were re-run on the current code in December 2026, except the load tests, which are from the weekend before the finale.</p>
+          <div class="table-scroll"><table>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><td>Scholarship rule tests, run on the phone each time the app opens</td><td class="num">47 of 47 pass</td></tr>
+              <tr class=hl><td>Students whose paths changed when only gender was flipped</td><td class="num">0 of 1,000</td></tr>
+              <tr><td>Network calls during the full student flow</td><td class="num">0</td></tr>
+              <tr><td>Automated tests</td><td class="num">109 server · 59 browser, all pass</td></tr>
+              <tr><td>Load test: 40 phones at classroom pace, sync time (95th percentile)</td><td class="num">80 ms</td></tr>
+              <tr><td>Load test: 2,960 updates in a burst</td><td class="num">0 errors, every row correct</td></tr>
+              <tr><td>Accuracy on real Tamil speech</td><td class="num">not measured yet</td></tr>
+            </tbody>
+          </table></div>
+          <p>The load tests ran on a laptop. The script that will score Tamil speech is written and waiting for recordings.</p>
+        </div>
+      </section>
+      <section aria-labelledby="openpath-5">
+        <h2 id="openpath-5">Trade-offs I made</h2>
+        <div class="prose">
+          <ul class="tradeoffs">
+            <li><b>Eligibility is decided by rules on the phone.</b>Writing 26 checks by hand took longer than asking a model, and someone has to update them when a scheme changes. In return every answer has a source, and the check is free and works offline.</li>
+            <li><b>The teacher never sees caste, income or gender.</b>The server rejects any update that contains them, so a teacher can't filter by them even for a good reason.</li>
+            <li><b>The student confirms every voice answer.</b>It adds a tap. It also means a wrong transcript can't change someone's suggestions.</li>
+            <li><b>Progress sync has no login in the demo.</b>It kept the demo quick to try. Anyone with the link can post progress for a roll number, so a pilot needs the teacher to enrol each phone.</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="openpath-6">
+        <h2 id="openpath-6">What I'd do next</h2>
+        <div class="prose">
+          <ul>
+            <li>Record Tamil samples from real speakers and measure how often the voice step picks the right answer.</li>
+            <li>Check the two Tamil Nadu schemes (Pudhumai Penn and Tamil Pudhalvan) against the government orders. Their rules come from news reports today.</li>
+            <li>Let teachers enrol phones with a QR code, and keep class data in Postgres so a restart doesn't clear it.</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+    <nav class="next-case" aria-label="More projects">
+      <a href="/#work"><small>Back to</small>All work</a>
+      <a href="/projects/onlabel.html" style="text-align:right"><small>Next case study</small>OnLabel →</a>
+    </nav>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Madhav K · Chennai, India</span>
+    <span><a href="mailto:madhavkomanduri@gmail.com">madhavkomanduri@gmail.com</a> · <a href="/assets/resume_general.pdf" download="Madhav_K_Resume.pdf">Resume</a></span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # maaadhavq.github.io
 
-Personal portfolio of Madhav K, AI developer in Chennai: **https://maaadhavq.github.io**
+Personal portfolio of Madhav K, AI engineer in Chennai: **https://maaadhavq.github.io**
 
 Plain HTML, CSS and vanilla JavaScript. No framework and no build step.
 
@@ -10,10 +10,12 @@ Plain HTML, CSS and vanilla JavaScript. No framework and no build step.
   The headline's last word cycles through things I've shipped: products, copilots, dashboards, pipelines.
 - **Selected work.** A grid of real screenshots of each project running. Hover a tile to scroll through
   the screenshot. Click one for a quick look (problem, what I built, result, product decision), with a
-  link to the full case study. Use ←/→ (or swipe) to move between quick looks. Two of them have
-  live demos with real data: an hour-by-hour NPCI clock for Mandate Retry and hoverable citations
-  from the PAD copilot.
-- **Habits from these projects.** Four plain statements about how the projects work, each linked
+  link to the full case study. Use ←/→ (or swipe) to move between quick looks. Four of them have
+  live demos with real data: OpenPath's three questions (in English or Tamil), a pick-a-claim review
+  from OnLabel, an hour-by-hour NPCI clock for Mandate Retry and hoverable citations from the PAD
+  copilot.
+- **Also built.** Four more repos, one line each.
+- **Habits from these projects.** Six plain statements about how the projects work, each linked
   to the project it describes.
 - **Skills.** Skills used in the projects on the page are clickable: picking one highlights the
   projects that use it.
@@ -78,4 +80,5 @@ cached old version for up to 10 minutes.
 
 ## Updating the resume
 
-Replace `assets/resume_general.pdf` and copy the same file to `resume.pdf`.
+Replace `assets/resume_general.pdf` and copy the same file to `resume.pdf`. It downloads as
+`Madhav_K_Resume.pdf`.
